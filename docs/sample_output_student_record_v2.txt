@@ -1,0 +1,171 @@
+============================================================
+  STUDENT RECORD & ACADEMIC MANAGEMENT SYSTEM  (v2.0)
+      Data Organization using Python Collections
+============================================================
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student by roll number
+ 3. Update student
+ 4. Delete student
+ 5. Display all students
+ 6. Class average & highest scorer
+ 7. List students by department
+ 8. Count students
+ 9. Reports (clubs / attention list)
+10. Load sample data
+ 0. Exit
+Enter choice: Sample data loaded: 4 student(s) added.
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student by roll number
+ 3. Update student
+ 4. Delete student
+ 5. Display all students
+ 6. Class average & highest scorer
+ 7. List students by department
+ 8. Count students
+ 9. Reports (clubs / attention list)
+10. Load sample data
+ 0. Exit
+Enter choice: 
+--- All Students ---
+Roll     Name              Dept   Average  Grade  Avg Att% 
+-----------------------------------------------------------
+CS101    Asha Rao          CSE    92.33    A+     92.0     
+CS102    Rahul Verma       CSE    57.67    D      69.0     
+EC201    Meera Iyer        ECE    81.0     A      88.0     
+ME301    Karan Singh       MECH   41.5     F      57.5     
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student by roll number
+ 3. Update student
+ 4. Delete student
+ 5. Display all students
+ 6. Class average & highest scorer
+ 7. List students by department
+ 8. Count students
+ 9. Reports (clubs / attention list)
+10. Load sample data
+ 0. Exit
+Enter choice: 
+--- Search Student ---
+Enter roll number: 
+  ----------------------------------------------------
+  Roll Number   : CS101
+  Registration  : REG001
+  Date of Birth : 21-08-2005
+  Name          : Asha Rao
+  Department    : CSE
+  Subject-wise  :
+      Mathematics      Marks:  92   Attendance:  90%
+      Programming      Marks:  95   Attendance:  94%
+      Data Structures  Marks:  90   Attendance:  92%
+  Average / Grade: 92.33 / A+
+  Clubs         : Coding, Music
+  Contact       : asha@example.com | 9876543210 | Pune
+  ----------------------------------------------------
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student by roll number
+ 3. Update student
+ 4. Delete student
+ 5. Display all students
+ 6. Class average & highest scorer
+ 7. List students by department
+ 8. Count students
+ 9. Reports (clubs / attention list)
+10. Load sample data
+ 0. Exit
+Enter choice: 
+--- Class Average and Highest Scorer ---
+Class average   : 68.12
+Highest scorer  : Asha Rao (92.33)
+Lowest average  : Karan Singh (41.5)
+
+Subject-wise average:
+  Data Structures :   90.0   (1 students)
+  English         :   75.5   (2 students)
+  Mathematics     :  67.25   (4 students)
+  Physics         :   61.0   (2 students)
+  Programming     :   72.0   (2 students)
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student by roll number
+ 3. Update student
+ 4. Delete student
+ 5. Display all students
+ 6. Class average & highest scorer
+ 7. List students by department
+ 8. Count students
+ 9. Reports (clubs / attention list)
+10. Load sample data
+ 0. Exit
+Enter choice: 
+--- Students by Department ---
+  CSE   : Asha Rao, Rahul Verma
+  ECE   : Meera Iyer
+  MECH  : Karan Singh
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student by roll number
+ 3. Update student
+ 4. Delete student
+ 5. Display all students
+ 6. Class average & highest scorer
+ 7. List students by department
+ 8. Count students
+ 9. Reports (clubs / attention list)
+10. Load sample data
+ 0. Exit
+Enter choice: 
+--- Student Count ---
+Total students: 4
+  CSE   : 2
+  ECE   : 1
+  MECH  : 1
+  Departments with no students: ['CIVIL']
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student by roll number
+ 3. Update student
+ 4. Delete student
+ 5. Display all students
+ 6. Class average & highest scorer
+ 7. List students by department
+ 8. Count students
+ 9. Reports (clubs / attention list)
+10. Load sample data
+ 0. Exit
+Enter choice: 
+--- Reports ---
+Club membership:
+  Coding   : Asha Rao, Meera Iyer
+  Music    : Asha Rao
+  Robotics : Meera Iyer
+  Sports   : Rahul Verma
+  Not in any club: ['Karan Singh']
+  Clubs with no members: ['Drama']
+
+Students needing attention (avg attendance < 75% or average < 50):
+  Rahul Verma, Karan Singh
+
+============ MAIN MENU ============
+ 1. Add student
+ 2. Search student by roll number
+ 3. Update student
+ 4. Delete student
+ 5. Display all students
+ 6. Class average & highest scorer
+ 7. List students by department
+ 8. Count students
+ 9. Reports (clubs / attention list)
+10. Load sample data
+ 0. Exit
+Enter choice: Goodbye!

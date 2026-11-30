@@ -1,0 +1,87 @@
+
+================================================================
+  SECTION 1: STRING CLEANING
+================================================================
+Raw lines found: 11
+  Invalid email for Hank Miller: 'hank@@email.com' (ignored)
+  Invalid age for Ivy Chen: 'abc' (ignored)
+
+Cleaned records (name, email, age):
+  ('Alice Johnson', 'alice@gmail.com', 24)
+  ('Bob Smith', 'bob@email.com', 31)
+  ('Charlie Brown', 'charlie@email.com', 24)
+  ('David Lee', '', 30)
+  ('Eve Adams', 'eve@spam-mail.com', 27)
+  ('Frank White', 'frank@tempmail.org', 19)
+  ('Alice Johnson', 'alice@gmail.com', 24)
+  ('Grace Hopper', 'grace@navy.mil', 45)
+  ('Hank Miller', '', 33)
+  ('Ivy Chen', 'ivy@gmail.com', None)
+  ('Jack Ryan', 'jack@email.com', 26)
+
+Duplicates removed: 1  ->  10 unique users remain
+
+================================================================
+  SECTION 2: LIST PROCESSING
+================================================================
+All names           : ['Alice Johnson', 'Bob Smith', 'Charlie Brown', 'David Lee', 'Eve Adams', 'Frank White', 'Grace Hopper', 'Hank Miller', 'Ivy Chen', 'Jack Ryan']
+Names with an email : ['Alice Johnson', 'Bob Smith', 'Charlie Brown', 'Eve Adams', 'Frank White', 'Grace Hopper', 'Ivy Chen', 'Jack Ryan']
+After append()      : ['Ivy Chen', 'Jack Ryan', 'Zara Khan'] ...
+After sort()        : ['Alice Johnson', 'Bob Smith', 'Charlie Brown', 'David Lee', 'Eve Adams', 'Frank White', 'Grace Hopper', 'Hank Miller', 'Ivy Chen', 'Jack Ryan', 'Zara Khan']
+After remove()      : ['Alice Johnson', 'Bob Smith', 'Charlie Brown', 'David Lee', 'Eve Adams', 'Frank White', 'Grace Hopper', 'Hank Miller', 'Ivy Chen', 'Jack Ryan']
+Index of 'Grace Hopper': 6  |  Count of 'Bob Smith': 1
+
+================================================================
+  SECTION 3: TUPLES (CONFIGURATION)
+================================================================
+CONFIG            : (100, 'Guest', 'v1.2', 25)
+max_users         : 100
+default_role      : Guest
+version           : v1.2
+age_threshold     : 25
+CONFIG.index('v1.2')   -> position 2
+CONFIG.count('Guest')  -> 1 time(s)
+Capacity check    : 10 users of 100 allowed
+
+================================================================
+  SECTION 4: SET LOGIC (EMAIL DOMAINS)
+================================================================
+Unique domains      : ['email.com', 'gmail.com', 'navy.mil', 'spam-mail.com', 'tempmail.org']
+Banned domains      : ['fakeinbox.net', 'spam-mail.com', 'tempmail.org']
+Intersection (banned domains FOUND in data): ['spam-mail.com', 'tempmail.org']
+Difference   (allowed domains)              : ['email.com', 'gmail.com', 'navy.mil']
+Union (all domains known)                   : ['email.com', 'fakeinbox.net', 'gmail.com', 'navy.mil', 'spam-mail.com', 'tempmail.org']
+
+Users with banned domains (flagged): ['Eve Adams', 'Frank White']
+Users kept after filtering         : ['Alice Johnson', 'Bob Smith', 'Charlie Brown', 'David Lee', 'Grace Hopper', 'Hank Miller', 'Ivy Chen', 'Jack Ryan']
+
+================================================================
+  SECTION 5: DICTIONARY MAPPING
+================================================================
+Name -> Age mapping : {'Alice Johnson': 24, 'Bob Smith': 31, 'Charlie Brown': 24, 'David Lee': 30, 'Grace Hopper': 45, 'Hank Miller': 33, 'Jack Ryan': 26}
+Over 25? mapping   : {'Alice Johnson': False, 'Bob Smith': True, 'Charlie Brown': False, 'David Lee': True, 'Grace Hopper': True, 'Hank Miller': True, 'Jack Ryan': True}
+
+Users grouped by domain:
+  (no email)    : David Lee, Hank Miller
+  email.com     : Bob Smith, Charlie Brown, Jack Ryan
+  gmail.com     : Alice Johnson, Ivy Chen
+  navy.mil      : Grace Hopper
+
+--------------------------------------------
+               FINAL SUMMARY                
+--------------------------------------------
+Name              Age   Over 25?  
+--------------------------------------------
+Alice Johnson     24    No        
+Bob Smith         31    Yes       
+Charlie Brown     24    No        
+David Lee         30    Yes       
+Grace Hopper      45    Yes       
+Hank Miller       33    Yes       
+Jack Ryan         26    Yes       
+--------------------------------------------
+Users analysed : 7
+Average age    : 30.4
+Oldest user    : Grace Hopper (45)
+Youngest user  : Alice Johnson (24)
+Users over 25  : 5
